@@ -290,86 +290,147 @@ Our do-it-yourself product for building your own site and AI tools.
 
 URL: https://thecoopbrla.com/products-and-services
 
-Every marketing and sales system your store runs on, handled by one team.
-Search, AI search, newsletters, email, content, social, vendors and co-op. We build it, run it and answer for it, so you deal with one partner instead of ten.
-
-Most stores buy these pieces from different vendors who never talk to each other. The content doesn't match the email, the email doesn't match the website, and nobody can tell you which lead came from where. We run it as one system. The photo we shoot on your lot Tuesday shows up in your newsletter, your offer email, your website and your social feeds, and it's all tracked back to the leads it brings in.
-
-## Get found on Google and in AI search
-Search engine optimization (SEO), generative engine optimization (GEO) and AI content
-Shoppers still search Google, but more of them now ask ChatGPT, Gemini or Google's AI answers which store to buy from. We make sure your store shows up in both places, with the right inventory, the right hours and the right reasons to choose you.
-- SEO for your inventory, service and specials pages
-- GEO, so AI assistants can read your site and recommend your store
-- AI-written content, checked and tuned by people who've worked dealership floors
-- Your Google Business Profile, kept current and active
-
-## Newsletters that sell the lifestyle, not just the car
-Luxury-lifestyle SEO newsletters
-Luxury buyers don't wake up wanting a spec sheet. They want the drive, the trip, the weekend. We write a newsletter tailored to your store and your market, full of local lifestyle stories your customers actually want to read, with your inventory and your service department woven in. Every issue also lives on your website as a page, so it keeps earning search traffic long after it lands in an inbox.
-- Written for your brand, your market and your buyers
-- Local stories, events and drives your customers care about
-- Published on your website for lasting SEO value
-- Sent to your customer list on a steady schedule
-
-## Offer emails that don't vanish after the send
-Newsletter and special-offer emails
-A good offer email gets a week of attention, then it's gone. We build your monthly specials, sales events and service offers as emails and as matching pages on your website. Customers can click through to a live offer, search engines can find it, and your sales team has one link to text a customer.
-- Monthly specials and sales event emails
-- Service and parts offers
-- Matching offer pages on your website
-- Built to meet manufacturer brand rules
-
-## Content that looks like your store
-Custom photo, video and drone work
-Real lot, real staff, real inventory. No stock images, ever. We shoot on your lot to a real shot list and deliver finished photos and vertical videos, ready for every channel you use.
-- On-lot photo and video shoots
-- Reels, walkarounds and short-form video
-- Drone footage
-- Graphics that meet your manufacturer's brand rules
-- Website creative that matches the rest of your campaign
-- Ready-made assets for Google Business and paid ads
-Yes! Drone work is included in our services.
-
-## Social media, run for you
-Social media management on our own publishing system
-We built our own publishing software to run social for the stores we work with. Each store gets posting rules by department, like new cars, used cars, service and parts, so the right post goes out on Instagram, Facebook and Google Business on the right day, timed to your promotions and your season. Every post gets reviewed before it publishes.
-- Posting plans by department
-- Scheduled around your promotions and events
-- One brand look across every platform
-- Human review before anything goes live
-
-## One partner for your whole tech stack
-Outsourced Chief Technology Officer (CTO) and Marketing Director, vendor management, and lead and CRM fixes
-You don't need more vendors. You need fewer, smarter partners. We act as your outsourced Chief Technology Officer and Marketing Director, become your single point of contact for every vendor, and fix the cracks where leads get lost.
-- Vendor management: we coordinate every vendor, cut overlap and keep them accountable
-- Customer relationship management (CRM) and lead-flow fixes, so no lead slips through
-- A custom weekly report for your general manager: traffic, inventory, leads, response times and close rates on one page
-- A sit-down every week to turn that report into what to do next
-- AI systems and custom apps we build ourselves, from publishing and reporting tools to lead handling and website chat
-
-## Make every dollar count
-Spend review and co-op management
-We find the waste in your marketing spend and help you get back every co-op dollar you're owed. Our work is built with manufacturer co-op rules in mind from the start, and we help you file the claims.
-- Marketing spend review, with waste cut
-- Manufacturer co-op claims, prepared and filed with you
-- Creative built to qualify for co-op from day one
-
-## Why The Cooperative
-We've spent two decades in hands-on dealership marketing, sales and systems work. We've sold cars, run campaigns and untangled vendor messes, so we build what moves metal, not what looks good in a deck.
-We use AI where it helps, then tailor it with deep dealer know-how, so it isn't average AI anymore. We call that Super Intelligence.
-We're fast, too. Creative is made in-house, so when a sales event or incentive changes, we can turn it around in hours, not weeks.
-And we're local. We're based in Baton Rouge, Louisiana, and we serve dealerships across the South with people who actually show up on your lot.
-
-## Beyond dealerships
-Small business startups: Website and brand consulting, go-to-market strategy and systems setup, so you start with the right foundation.
-Restaurants: Website builds, menu content, photography and full social media management.
-Own Your Web: Need a modern site you own? Visit Own Your Web. https://ownyourweb.ai
-
-### One team. Every system. Let's see if we're a good fit.
-Whether you run a single store or a growing auto group, we'll meet you where you are.
-Call (225) 240-4570, email lance@thecoopbrla.com, or chat with us.
-
-### Dealer marketing services in Baton Rouge, Louisiana, and across the South
-The Cooperative Agency is a dealership marketing and sales systems partner based in Baton Rouge, Louisiana. We help car dealerships and auto groups across the South get found, stay top of mind and turn more leads into sales. Our services include search engine optimization (SEO) for dealer websites, generative engine optimization (GEO) so AI assistants like ChatGPT and Google's AI answers can recommend your store, and AI-assisted content written and checked by people with real dealership experience.
-For luxury and premium stores, we write lifestyle SEO newsletters tailored to each dealership. Every issue is published on the dealer's website, so it keeps building search visibility after it's sent. We also build monthly special-offer and sales event emails with matching website pages, so every offer can be found, shared and tracked.
-Our in-house team shoots custom dealership photography, video, reels and drone footage, and runs social media publishing on our own system, with posts planned by department and reviewed before they publish. As an outsourced Chief Technology Officer (CTO) and Marketing Director, we manage dealer vendors, fix customer relationship management (CRM) and lead-flow issues, build weekly general manager reports, review marketing spend and help with manufacturer co-op claims. It's one team and one point of contact for the whole operation.
+## Content. AI readiness. Search. Email. Social. Your whole store's marketing, one team.
+We shoot real content at your store, make your site readable by Google and AI shoppers, run your social, newsletters and offer emails, and fix where leads slip through. One partner instead of ten.
+We work on any website platform, and we work great with Motive.
+Start a chat
+See how it all fits
+Tell us about your store in the chat and Lance will reach out to set up a time.
+We'll talk through your goals before anyone mentions a number.
+### Every step from first search to sold.
+A shopper finds you, lands on your site, reaches out, hears from you until they're ready, then comes in and buys. Most stores have a different vendor at every step, and nobody watching the whole path. We cover all of it.
+01
+### They find you.
+If they can't find you, nothing else matters.
+- We build the pages Google and AI actually read: inventory, service, specials, buyer's guides.
+- We keep your Google profile fresh, and we're piloting a feed that gets your cars into AI shopping answers.
+- We shoot at your store and run your social. Your lot, your people, your cars. Not the same factory photos everybody runs.
+- We buy your ads on Google and Meta, or manage whoever does.
+AI shopping feed (pilot)
+Audi Baton Rouge
+From the shoot to social
+On the shoot at BMW of Jackson
+BMW of Jackson
+On social at Harris Porsche
+Harris Porsche
+On the shoot at Audi Baton Rouge
+Audi Baton Rouge
+On social
+2026 BMW X5 on the lot at Brian Harris BMW
+Brian Harris BMW
+911 Carrera S in the showroom at Harris Porsche
+Harris Porsche
+Harris Porsche, 2015 911 GT3 walkaround Reel. Instagram and Facebook, Nov 2026.
+Harris Porsche
+Meet Seth LeBlanc at Harris Porsche
+Harris Porsche
+From the air
+Drone footage on the lot at BMW of Jackson
+BMW of Jackson
+The new-car building at Audi Baton Rouge
+Audi Baton Rouge
+The dealership at Brian Harris BMW
+Brian Harris BMW
+Start a chat and ask what your store is missing.
+02
+### They land and reach out.
+Getting them to your site is half of it. Getting them to reach out is the job.
+- Model and buyer's guide pages that explain lease, finance or buy like a person would.
+- Specials, service and loyalty pages that are actually current.
+- We find where your leads leak (forms, calls, chats) and plug it.
+- Smaller independent store? We'll build the whole site.
+Buyer's guide: lease, finance or buy
+Brian Harris BMW
+Buyer's guide: lease, finance or pay cash
+Audi Baton Rouge
+Service specials
+Audi Baton Rouge
+Loyalty page
+Audi Baton Rouge
+Start a chat and ask where your leads are slipping.
+03
+### They stay with you.
+Most people aren't buying today. We keep you in front of them until they are.
+- We clean up your CRM and follow-up so no lead sits.
+- Newsletters people want to open, with your specials inside.
+- Monthly specials, event and service emails, each with its own page.
+- Retargeting for folks who already looked.
+From real issues.
+S Line News issue 02
+Audi Baton Rouge
+The Ultimate Driver issue 02
+Brian Harris BMW
+From Audi Baton Rouge's S Line News: The Hallelujah Crab at Juban's
+Audi Baton Rouge
+From Audi Baton Rouge's S Line News: The Chocolate Cappuccino at Highland Coffees
+Audi Baton Rouge
+From Audi Baton Rouge's S Line News: Alfredo Rodríguez at the Manship
+Audi Baton Rouge
+Pages built from our emails.
+November specials email, and its page on the dealer's site
+Brian Harris BMW
+Start a chat
+04
+### They buy, and you see what worked.
+You should know what sold the car, and what you're just paying for.
+- One page every week for your GM: traffic, leads, response time, closes, and what to do next.
+- We manage your vendors and cut the overlap.
+- We move your money to what's selling cars.
+- Custom AI tools built around how your store works.
+We work for you, not for your vendors.
+Sample weekly GM report
+Sample, demo data.
+Sample, demo data.
+Start a chat
+05
+### All of this is live on dealer sites today.
+Audi Baton Rouge · Brian Harris BMW · Harris Porsche · BMW of Jackson
+Every store example above is real work for a real store, not a mockup.
+06
+### Getting started is simple.
+- Start a chat. Tell us about your store in the chat, and Lance will reach out to set up a time. No pressure.
+- We show you where we'd start. We walk your path from search to sale and tell you plainly where shoppers and leads are getting lost.
+- We take it off your plate. One team, one point of contact, every step covered.
+Start a chat
+07
+### Your co-op dollars can cover a lot of this.
+Our goal is to get 50 to 75 percent of eligible spend covered by manufacturer co-op. We've done it before, though it's not guaranteed.
+Start a chat and ask how co-op works for your store.
+08
+### Why The Cooperative
+Two decades selling cars, running campaigns and untangling vendor messes. Creative made in-house, so when an incentive changes, your creative changes fast. We send real creators to your store, so your content looks like your store. And we're based in Baton Rouge, serving dealerships across the South.
+“ We build what moves metal, not what looks good in a deck.
+09
+### Straight answers
+We already have a website provider. Do we have to switch?
+No. We work on any website platform, and we work great with Motive. We make the site you have work harder.
+We already have vendors for some of this.
+That's normal. We'll look at what you're paying for, keep what works, cut the overlap and hold the rest accountable.
+Is this just AI-generated content?
+No. We send real creators to your store to shoot your lot, your people and your inventory. No stock images, ever.
+We're a single store, not a group. Is this for us?
+Yes. Single rooftop or growing auto group, we meet you where you are.
+What does it cost?
+It depends on what your store needs, and a lot of it can qualify for manufacturer co-op. We'll talk through your goals before anyone mentions a number.
+10
+### Let's see what this does for your store.
+Start a chat and we'll walk your path from first search to sold. We'll talk through your goals before anyone mentions a number.
+Start a chat
+Tell us about your store in the chat and Lance will reach out to set up a time.
+Rather talk now? Call (225) 240-4570 .
+11
+### Not a dealership?
+We also consult for startups and build sites and run social for restaurants.
+Start a chat
+### Dealer marketing products and services, from Baton Rouge, Louisiana
+The Cooperative Agency, based in Baton Rouge, Louisiana, helps car dealerships and auto groups across the South at every step from first search to sold. To get stores found, we handle search engine optimization (SEO) for inventory, service, specials, model-launch and buyer's guide pages, along with AI search optimization and AI readiness, so search engines, AI assistants and Google's AI answers can not only find a dealer's site but actually read it, use it and recommend the store. Those pages are built as a resource for people and AI alike. We also manage the dealer's Google Business Profile and keep it current with fresh update posts. For social, we come on site and into the area and shoot the lot, staff, inventory and the places around the store, so the content looks familiar to local customers, not the same factory photos every store uses. That includes on-lot photo and video, reels, walkarounds, short videos and drone, plus graphics that meet the manufacturer's brand rules. Social is planned by department, timed to the store's promotions, and every post is reviewed before it goes live. We can buy ads on Google and Meta, or manage the buy through someone else, depending on what the store has going on, including ad creative when that's what's needed. We're also piloting an AI shopping assistant feed that works alongside the dealer's site: it makes inventory, prices and specials readable to AI shopping assistants, so they can answer shoppers with the store's real cars and send the lead to the dealer.
+When shoppers land, we build the pages they actually land on: feature, model and buyer's guide pages that explain lease, finance or buy in plain language; specials, service and loyalty pages, kept current with every offer; and website creative on whatever platform the site runs on. We get the Google Business Profile ready for shoppers who call or get directions straight from search, and we fix lead capture by finding the spots where forms, calls and chats slip through and closing them. For a smaller independent store, we can build the whole site, too.
+To keep them close, we set up and fix customer relationship management (CRM) and follow-up, so leads land with the right person and nobody goes cold because one vendor's system didn't talk to another's. We write lifestyle newsletters people have a reason to open: where to eat and drink around town, the coffee worth the drive, the music coming up. The store's specials ride along inside, so the store stays top of mind until they're ready. We also send monthly specials, sales event, and service and parts emails, each with a matching page on the dealer's site so customers can click through, Google can find it and the sales team has one link to text. When we're buying the store's ads, we run retargeting ads on Google and Meta that keep the store in front of shoppers who've already visited.
+To close the loop, we deliver a one-page weekly general manager report covering traffic, inventory, leads, response times and close rates, then sit down with the store and turn it into what to do next. We coordinate vendors, cut the overlap and hold them accountable, so the store stops paying for what doesn't work. We review marketing spend so dollars move to what's actually selling cars, and we build custom AI tools shaped around how the store sells and services cars. We consult on manufacturer co-op. Think of us as an outsourced marketing director and tech lead, with one team and one point of contact for the whole path.
+Email
+lance@thecoopbrla.com
+Phone
+(225) 240-4570
+Start a chat with us.
+The Cooperative Agency · Baton Rouge, Louisiana
+Home · FAQ · Contact · Products & Services · Careers · Privacy · SMS Terms
